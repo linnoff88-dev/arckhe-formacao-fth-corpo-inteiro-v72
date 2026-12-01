@@ -4,7 +4,7 @@ Nota: 9/10
 
 Revisor independente (nêo o autor). Li `conteudo/pt/curso.json`, as 8 aulas, `PLANO.md`, `ATUALIZACAO.md`, o kit (`kit/*.py`, `kit/blocos/*.sh`, `kit/saidas/*.txt`) e conferi contra as fontes:
 - `PESQUISA-ESTADO-DA-ARTE.md` (FTH), `PESQUISA-MODELOS.md` e `PESQUISA-ECOSSISTEMA.md` (VLA);
-- READMEs e código clonados em `scratchpad/formacao-fth-corpo-inteiro-v72/src/`: GMR `bb1bbe4` (02/04/2026), GR00T-WholeBodyControl `45c03fa` (13/10/2026), mjlab `8bb2bc9` (18/10/2026), whole_body_tracking `9db9158` (15/10/2026);
+- READMEs e código clonados em `scratchpad/arckhe-formacao-fth-corpo-inteiro-v72/src/`: GMR `bb1bbe4` (02/04/2026), GR00T-WholeBodyControl `45c03fa` (13/10/2026), mjlab `8bb2bc9` (18/10/2026), whole_body_tracking `9db9158` (15/10/2026);
 - o Menagerie `62ab00f` da bancada do autor (só leitura; medi limites, kp e torques com o MuJoCo 3.16.0 do venv).
 
 Rodei 6 "pronto quando" que nêo tinham captura numa bancada isolada (`FTH` apontando para pasta minha; nada do repo nem da bancada do autor foi alterado).
